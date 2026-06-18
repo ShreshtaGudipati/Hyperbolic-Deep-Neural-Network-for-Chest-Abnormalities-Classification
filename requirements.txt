@@ -1,0 +1,15 @@
+torch
+torchvision
+pytorch-lightning
+torchmetrics
+geoopt
+numpy
+pandas
+matplotlib
+pillow
+streamlit
+albumentations
+opencv-python-headless
+medmnist
+grad-cam
+scikit-learn
